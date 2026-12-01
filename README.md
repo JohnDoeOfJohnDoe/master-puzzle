@@ -6,11 +6,11 @@
 
 A continuously evolving interconnected puzzle game. Solve puzzles, collect keys, and return for new challenges as the game expands.
 
-### Current version: v0.3.0
+### Current version: v0.3.1
 
 - Puzzle 001 — The Hidden Key (Word Search): available.
 - Puzzle 002 — The Numerical Gate (Sudoku): available after Puzzle 001. Use the Word Search key to activate five missing clues, then solve the grid to acquire a coordinate key. Includes pencil notes, undo, erase, hints, a timer, mistake feedback and remaining-number counts.
-- Puzzle 003 — The Fractured Field (Minesweeper): available after Sudoku. Its coordinate key reveals nine safe starting positions on a deterministic, no-guess 9×9 minefield with 12 mines. Clear all 69 safe cells to acquire the fragment map.
+- Puzzle 003 — The Fractured Field (Minesweeper): available after Sudoku. Its coordinate key reveals nine safe starting positions on a deterministic, no-guess 9×9 minefield with 12 mines. Clear all 69 safe cells to acquire the fragment map. Includes status feedback, flagging, hints, recoverable mine hits and read-only move replay with timeline controls.
 - Puzzle 004 — Jigsaw: coming in a future update. Keep the fragment map.
 
 Your progress is saved in your browser. Use the same game link for future updates.
