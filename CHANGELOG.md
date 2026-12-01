@@ -2,6 +2,22 @@
 
 Every game update receives a visible version number and an entry here and in the in-game version history. Patch releases fix or refine existing features; minor releases add puzzles or functionality; major releases mark substantial milestones. Preserve existing puzzle IDs, output keys and compatible saves whenever possible.
 
+## v0.3.1 — Minefield feedback and replay
+
+### Added
+- Read-only replay of recorded board states, with previous/next controls, autoplay, pause and a position slider. Up to 240 recent frames are saved; replay does not alter live progress or advance the game timer.
+- Game-state indicator for locked, playing, paused, mine hit, cleared and replay states.
+- Cell legend and persistent most recent mine-hit feedback.
+
+### Preserved
+- Existing AENNOEPHISYNTEK styling, layout, responsive sizing, counters, flag mode, hints and recoverable mistakes.
+- Deterministic minefield, Sudoku dependency, original fragment map, public URL and compatible saved progress.
+- Older saves start their replay history at the restored board; moves made before this release cannot be reconstructed.
+
+### Verified
+- JavaScript syntax, HTML references, legacy save migration, mine-hit/flag recording, replay seeking and autoplay, read-only saves, restoration, logic-only completion, navigation and reset passed simulated interaction tests.
+- Live deployment and browser visual appearance not independently verified. Puzzle 004 remains planned.
+
 ## v0.3.0 — The Fractured Field
 
 ### Added
