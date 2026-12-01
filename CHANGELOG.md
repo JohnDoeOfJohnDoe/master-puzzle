@@ -2,6 +2,16 @@
 
 Every game update receives a visible version number and an entry here and in the in-game version history. Patch releases fix or refine existing features; minor releases add puzzles or functionality; major releases mark substantial milestones. Preserve existing puzzle IDs, output keys and compatible saves whenever possible.
 
+## v0.1.2 — Fit-to-screen layout
+
+### Fixed
+- Desktop layout places the word list, completion key, and controls beside the board instead of below it.
+- Board size adapts to viewport height as well as width; mobile uses a compact stacked layout.
+- Reduced vertical spacing while retaining readable letters and normal page scrolling on very short screens.
+
+### Unchanged
+- Puzzle data, validation, progression key and browser save schema.
+
 ## v0.1.1 — Layout and release history
 
 ### Fixed
