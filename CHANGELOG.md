@@ -2,6 +2,15 @@
 
 Every game update receives a visible version number and an entry here and in the in-game version history. Patch releases fix or refine existing features; minor releases add puzzles or functionality; major releases mark substantial milestones. Preserve existing puzzle IDs, output keys and compatible saves whenever possible.
 
+## v0.1.3 — Public navigation
+
+### Added
+- Prominent Play the Game link at the top of the repository README, pointing to the public GitHub Pages website.
+- Instructions for visitors and current release label.
+
+### Unchanged
+- Game mechanics, layout and saved progress.
+
 ## v0.1.2 — Fit-to-screen layout
 
 ### Fixed
