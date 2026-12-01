@@ -2,6 +2,25 @@
 
 Every game update receives a visible version number and an entry here and in the in-game version history. Patch releases fix or refine existing features; minor releases add puzzles or functionality; major releases mark substantial milestones. Preserve existing puzzle IDs, output keys and compatible saves whenever possible.
 
+## v0.3.0 — The Fractured Field
+
+### Added
+- Puzzle 003: deterministic 9×9 Minesweeper with 12 mines and 69 safe cells, activated by the nine-digit coordinate key from Puzzle 002.
+- The nine safe starting coordinates and surrounding empty-cell expansions reveal the initial field. The generator verifies a complete solution using basic local Minesweeper deductions before accepting a board.
+- Tap-to-reveal, right-click or F-key flagging, mobile flag mode, numbered-cell chording, three deduction hints, recoverable mine hits, mistake counter, timer, pause/resume and reset.
+- Independent autosave, navigation gating, and a fragment map containing the 12 mine coordinates and an 81-cell mask for future Puzzle 004 (Jigsaw).
+
+### Improved
+- Responsive compact layout; keyboard arrow navigation and accessible cell labels.
+- Earlier puzzle resets temporarily lock downstream progress without deleting its saves.
+
+### Verified
+- Published key produces 31 initially revealed safe cells and a board solvable without guessing; simulated UI playthrough passed using only visible clues and flags.
+- Tested full three-puzzle progression, wrong-key rejection, safe coordinates, mine-hit recovery, flags, hints, timer/pause, save restoration, completion map, return navigation and prerequisite reset/reunlock.
+
+### Unchanged
+- Word Search and Sudoku boards, keys, save formats and public URL. Puzzle 004 remains planned; live deployment and actual browser visual appearance not independently verified.
+
 ## v0.2.1 — Sudoku assistance
 
 ### Added
