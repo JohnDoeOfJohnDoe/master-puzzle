@@ -9,8 +9,14 @@ Every game update receives a visible version number and an entry here and in the
 - Game-state indicator for locked, playing, paused, mine hit, cleared and replay states.
 - Cell legend and persistent most recent mine-hit feedback.
 
+### Fixed (same version)
+- Revealing an unflagged mine immediately ends the current Minesweeper attempt. All mines are exposed, the triggered mine is highlighted, incorrect flags are marked, the timer stops and gameplay is locked until retry.
+- Flags protect covered cells from direct reveal and chording. Incorrect flag placement may cause a loss when chording. The loss state survives reload; replay is read-only and cannot reverse a loss.
+- Retry restores the same verified field and Sudoku safe cells without resetting earlier puzzles. Existing saves made under the previous recoverable-hit rules are not retroactively marked as lost.
+- Tested flag protection, direct and chord-triggered loss, mine exposure, incorrect flags, timer freeze, loss persistence, replay, retry, old-save migration and a successful no-guess completion.
+
 ### Preserved
-- Existing AENNOEPHISYNTEK styling, layout, responsive sizing, counters, flag mode, hints and recoverable mistakes.
+- Existing AENNOEPHISYNTEK styling, layout, responsive sizing, counters, flag mode and hints. Classic loss rules supersede the previous recoverable-hit behavior.
 - Deterministic minefield, Sudoku dependency, original fragment map, public URL and compatible saved progress.
 - Older saves start their replay history at the restored board; moves made before this release cannot be reconstructed.
 
