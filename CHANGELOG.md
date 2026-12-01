@@ -2,6 +2,25 @@
 
 Every game update receives a visible version number and an entry here and in the in-game version history. Patch releases fix or refine existing features; minor releases add puzzles or functionality; major releases mark substantial milestones. Preserve existing puzzle IDs, output keys and compatible saves whenever possible.
 
+## v0.2.0 — The Numerical Gate
+
+### Added
+- Puzzle 002: a 9×9 Sudoku with 25 ordinary clues and five key-activated clues. The activated grid has exactly one solution.
+- Puzzle navigation and dependency gating: completing Puzzle 001 unlocks Sudoku, and the earned key supplies five actual Sudoku givens.
+- On-screen number pad, keyboard input, conflict checking, independent reset, automatic saving and progression export.
+- Puzzle 002 produces a nine-digit coordinate key from the completed Sudoku's main diagonal for Puzzle 003 — Minesweeper. The digit at each position specifies the safe column for that row.
+
+### Improved
+- Responsive Sudoku layout with controls beside the board on desktop and a compact stacked layout on mobile.
+- Returning players keep existing Word Search progress; resetting Puzzle 001 temporarily locks Sudoku without deleting its progress.
+
+### Verified
+- Unique-solution solver, JavaScript syntax, HTML ID references, simulated DOM interaction, key rejection, activation, completion, save restoration and dependency reset/reunlock.
+
+### Unchanged
+- Original Word Search grid, validation, numeric key and storage schema; public game URL.
+- Puzzle 003 remains planned. Live browser deployment and visual layout have not been independently tested.
+
 ## v0.1.3 — Public navigation
 
 ### Added
