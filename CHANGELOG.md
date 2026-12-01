@@ -1,4 +1,4 @@
-# Master Puzzle — Changelog
+# AENNOEPHISYNTEK — Changelog
 
 Every game update receives a visible version number and an entry here and in the in-game version history. Patch releases fix or refine existing features; minor releases add puzzles or functionality; major releases mark substantial milestones. Preserve existing puzzle IDs, output keys and compatible saves whenever possible.
 
