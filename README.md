@@ -1,4 +1,4 @@
-# The Master Puzzle
+# AENNOEPHISYNTEK
 
 ## [▶ PLAY THE GAME](https://johndoeofjohndoe.github.io/master-puzzle/)
 
