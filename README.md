@@ -6,10 +6,11 @@
 
 A continuously evolving interconnected puzzle game. Solve puzzles, collect keys, and return for new challenges as the game expands.
 
-### Current version: v0.1.3
+### Current version: v0.2.0
 
 - Puzzle 001 — The Hidden Key (Word Search): available.
-- Puzzle 002 — Sudoku: coming in a future update.
+- Puzzle 002 — The Numerical Gate (Sudoku): available after Puzzle 001. Use the Word Search key to activate five missing clues, then solve the grid to acquire a coordinate key.
+- Puzzle 003 — Minesweeper: coming in a future update. Keep the Sudoku coordinate key.
 
 Your progress is saved in your browser. Use the same game link for future updates.
 
