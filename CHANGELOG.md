@@ -2,6 +2,26 @@
 
 Every game update receives a visible version number and an entry here and in the in-game version history. Patch releases fix or refine existing features; minor releases add puzzles or functionality; major releases mark substantial milestones. Preserve existing puzzle IDs, output keys and compatible saves whenever possible.
 
+## v0.2.1 — Sudoku assistance
+
+### Added
+- Undo (up to 100 moves per session), erase, pencil notes with automatic removal of resolved candidates, and three hints per attempt.
+- Mistake counter with no lockout; timer and pause/resume; remaining-digit counts on a 3×3 keypad.
+- Row, column, box and matching-number highlights; distinct colors for clues, player entries and errors.
+- Persistent notes, mistakes, hint count and elapsed play time.
+
+### Improved
+- Immediate incorrect-entry feedback, including incorrect entries restored from older saves; progress measures correct cells rather than merely filled cells.
+- Compact responsive controls, separate reset and existing completion-key export.
+
+### Verified
+- Original activated 30-clue Sudoku has one solution; all 51 missing cells are solvable using naked singles alone (no guessing).
+- JavaScript syntax and simulated interaction tests passed for activation, wrong entries, undo, notes, erase, hints, timer, pause/resume, save/reload, completion, legacy save migration and prerequisite reset.
+
+### Unchanged
+- Original Sudoku grid, Word Search, both progression keys, compatible save schema and public URL. Minesweeper remains planned.
+- Live deployment and browser visual appearance not independently verified.
+
 ## v0.2.0 — The Numerical Gate
 
 ### Added
